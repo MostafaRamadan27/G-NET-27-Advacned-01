@@ -1,4 +1,7 @@
-﻿namespace G_NET_27_Advacned_01
+﻿using G_NET_27_Advacned_01.Generic;
+using System.ComponentModel;
+
+namespace G_NET_27_Advacned_01
 {
     internal class Program
     {
@@ -7,6 +10,20 @@
             #region Q1: What is a generic class? Why use generics?
             // generic allow to define type-safe classes , interface , delegate , method without committing specific data type until the code is used
             // because he allow to make code reusable and type safty and improve performance
+            #endregion
+
+            #region Q2: Write a generic class Container<T> with Add and Get methods
+
+            //Container<int> container = new Container<int>();
+            //container.Add(5);
+            //container.Add(3);
+            //container.Add(2);
+            //container.Add(1);
+            //var result = container.GetValues();
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
             #endregion
         }
     }
