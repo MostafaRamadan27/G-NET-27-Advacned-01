@@ -109,7 +109,22 @@ namespace G_NET_27_Advacned_01
             //Zoo<Dog> zoo = new Zoo<Dog>();
 
             #endregion
-        }
+
+            #region Q12: How do you apply multiple constraints? Write an example. 
+            // if we need to apply multiple constraints => class/struct first, then interfaces, then new() last!
+     //        public class Mapper<TSource, TDest>
+     //where TSource : class
+     //where TDest : class, new()
+     //   {
+     //       public TDest Map(TSource source)
+     //       {
+     //           var dest = new TDest();
+     //           return dest;
+     //       }
+     //   }
+
+        #endregion
+    }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
         //{
