@@ -38,13 +38,29 @@ namespace G_NET_27_Advacned_01
             //Swap<int>(ref x, ref y);
             //Console.WriteLine($"x = {x} , y = {y}");
             #endregion
+
+            #region Q5: Write a generic method FindMax<T> that finds maximum value
+            // int a = 5;
+            //    int b = 7;
+            //int Max = Max<int>(a, b);
+            //Console.WriteLine($"Max: {Max}");
+            #endregion
         }
+        #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
         //{
         //    T temp = a; 
         //    a = b;
         //    b = temp;
 
+        //} 
+        #endregion
+        #region Find Max
+        //public static T Max<T>(T a , T b) where T : IComparable<T>
+        //{
+        //    return a.CompareTo(b) > 0 ? a : b;
         //}
+
+        #endregion
     }
 }
