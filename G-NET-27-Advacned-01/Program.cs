@@ -45,6 +45,17 @@ namespace G_NET_27_Advacned_01
             //int Max = Max<int>(a, b);
             //Console.WriteLine($"Max: {Max}");
             #endregion
+
+            #region Q6: What is a generic interface? Write IRepository<T>. 
+            // generic interface define contract with type parameter Classes implementing them specify the actual types.
+            //      internal interface IRepository<T>
+            //{
+            //    T? GetValue(int id);
+            //    void Add(T item);
+            //    void Delete(T item);
+            //}
+
+            #endregion
         }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
