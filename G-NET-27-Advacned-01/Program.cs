@@ -30,6 +30,21 @@ namespace G_NET_27_Advacned_01
             //Pair<string, int> pair = new Pair<string, int>("Mostafa" , 5);
             //Console.WriteLine($"Name: {pair.Name} ,Age: {pair.Age}");
             #endregion
+
+            #region Q4: What is a generic method? Write Swap<T> method.
+            // generic method declare its own paramater
+            //int x = 5;
+            //int y = 6;
+            //Swap<int>(ref x, ref y);
+            //Console.WriteLine($"x = {x} , y = {y}");
+            #endregion
         }
+        //public static void Swap<T>(ref T a , ref T b) 
+        //{
+        //    T temp = a; 
+        //    a = b;
+        //    b = temp;
+
+        //}
     }
 }
