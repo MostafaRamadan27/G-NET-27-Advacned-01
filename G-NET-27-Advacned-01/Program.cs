@@ -63,6 +63,15 @@ namespace G_NET_27_Advacned_01
             ////Nullables<string> Name = new Nullables<string>("10");
 
             #endregion
+
+            #region Q8: What is the 'class' constraint? Write an example.
+            //Cashe<string> cashe = new Cashe<string>("Ali");
+            //Console.WriteLine(cashe.get());
+            //Console.WriteLine(cashe.isSame("ali"));
+            //cashe.clear();
+            //Console.WriteLine(cashe);
+
+            #endregion
         }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
