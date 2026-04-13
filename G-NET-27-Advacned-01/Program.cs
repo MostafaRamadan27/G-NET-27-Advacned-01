@@ -25,6 +25,11 @@ namespace G_NET_27_Advacned_01
             //    Console.WriteLine(item);
             //}
             #endregion
+
+            #region Q3:What are multiple type parameters? Write Pair<TKey, TValue>.
+            //Pair<string, int> pair = new Pair<string, int>("Mostafa" , 5);
+            //Console.WriteLine($"Name: {pair.Name} ,Age: {pair.Age}");
+            #endregion
         }
     }
 }
