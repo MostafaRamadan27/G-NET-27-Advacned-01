@@ -1,4 +1,5 @@
 ﻿using G_NET_27_Advacned_01.Generic;
+using System.Data;
 
 
 namespace G_NET_27_Advacned_01
@@ -57,7 +58,8 @@ namespace G_NET_27_Advacned_01
 
             #endregion
 
-            #region Q7: What is the 'struct' constraint? Write an example.
+            #region Q7: What is the 'struct' constraint? Write an example.\
+            //where T : struct restricts T to value types only. 
             //Nullables<int> number = new Nullables<int>(10);
             //Nullables<double> number02 = new Nullables<double>(10);
             ////Nullables<string> Name = new Nullables<string>("10");
@@ -65,12 +67,30 @@ namespace G_NET_27_Advacned_01
             #endregion
 
             #region Q8: What is the 'class' constraint? Write an example.
+            //where T : class restricts T to reference types only. 
+
             //Cashe<string> cashe = new Cashe<string>("Ali");
             //Console.WriteLine(cashe.get());
             //Console.WriteLine(cashe.isSame("ali"));
             //cashe.clear();
             //Console.WriteLine(cashe);
 
+            #endregion
+
+            #region Q9: What is the 'new()' constraint? Write an example.
+            //where T : new() requires T to have a public parameterless constructor
+            //Factory<User> userFactory = new Factory<User>();
+            //User user = userFactory.Create();
+            //var users = userFactory.CreateMany(3);
+            //user.Name = "Mostafa";
+            //users[0].Name = "Ali";
+            //users[1].Name = "Ahmed";
+            //users[2].Name = "Omar";
+            //Console.WriteLine($"User Name: {user.Name}");
+            //foreach (var item in users)
+            //{
+            //    Console.WriteLine(item.Name);
+            //}
             #endregion
         }
         #region Swap Method
