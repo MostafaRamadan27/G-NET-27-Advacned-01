@@ -100,8 +100,14 @@ namespace G_NET_27_Advacned_01
             //Sorter<int> sorter = new Sorter<int>();
             //    int[] array = { 5, 2, 9, 1, 5, 6 };
             //    sorter.BubbleSort(array);
-          
+
             //Console.WriteLine(  sorter.Max(array));
+            #endregion
+
+            #region Q11: What is the base class constraint? Write an example.
+            // Where T : BaseClass requires T to inherit from a specific base class.
+            //Zoo<Dog> zoo = new Zoo<Dog>();
+
             #endregion
         }
         #region Swap Method
