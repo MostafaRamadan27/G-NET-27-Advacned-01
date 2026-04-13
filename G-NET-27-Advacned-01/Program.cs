@@ -1,5 +1,5 @@
 ﻿using G_NET_27_Advacned_01.Generic;
-using System.ComponentModel;
+
 
 namespace G_NET_27_Advacned_01
 {
@@ -54,6 +54,13 @@ namespace G_NET_27_Advacned_01
             //    void Add(T item);
             //    void Delete(T item);
             //}
+
+            #endregion
+
+            #region Q7: What is the 'struct' constraint? Write an example.
+            //Nullables<int> number = new Nullables<int>(10);
+            //Nullables<double> number02 = new Nullables<double>(10);
+            ////Nullables<string> Name = new Nullables<string>("10");
 
             #endregion
         }
