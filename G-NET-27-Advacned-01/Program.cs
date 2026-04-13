@@ -1,4 +1,5 @@
 ﻿using G_NET_27_Advacned_01.Generic;
+using G_NET_27_Advacned_01.Interface;
 using System.Data;
 
 
@@ -91,6 +92,16 @@ namespace G_NET_27_Advacned_01
             //{
             //    Console.WriteLine(item.Name);
             //}
+            #endregion
+
+            #region Q10:  What is the interface constraint? Write an example.
+            //where T : IInterface requires T to implement a specific interface. This enables calling interface methods on type parameter.
+
+            //Sorter<int> sorter = new Sorter<int>();
+            //    int[] array = { 5, 2, 9, 1, 5, 6 };
+            //    sorter.BubbleSort(array);
+          
+            //Console.WriteLine(  sorter.Max(array));
             #endregion
         }
         #region Swap Method
