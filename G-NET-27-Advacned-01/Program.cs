@@ -163,7 +163,16 @@ namespace G_NET_27_Advacned_01
             #region Q18: How do static members work in generic types?
             //Each closed generic type has its own copy of static fields.List<int> and List<string> have separate static data!
             #endregion
-        }
+
+            #region Q19: How can you inherit from a generic class?
+            //Pattern 1: Inherit and Pass Type Parameter
+            //public class CachedRepository<T> : Repository<T> { }
+            //Pattern 2: Inherit with Concrete Type
+            //public class UserRepository : Repository<User> { }
+            //Pattern 3: Add New Type Parameter
+        //public class KeyedRepository<TKey, TEntity> : Repository<TEntity> { }
+        #endregion
+    }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
         //{
