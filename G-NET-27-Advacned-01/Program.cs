@@ -112,19 +112,24 @@ namespace G_NET_27_Advacned_01
 
             #region Q12: How do you apply multiple constraints? Write an example. 
             // if we need to apply multiple constraints => class/struct first, then interfaces, then new() last!
-     //        public class Mapper<TSource, TDest>
-     //where TSource : class
-     //where TDest : class, new()
-     //   {
-     //       public TDest Map(TSource source)
-     //       {
-     //           var dest = new TDest();
-     //           return dest;
-     //       }
-     //   }
+            //        public class Mapper<TSource, TDest>
+            //where TSource : class
+            //where TDest : class, new()
+            //   {
+            //       public TDest Map(TSource source)
+            //       {
+            //           var dest = new TDest();
+            //           return dest;
+            //       }
+            //   }
 
-        #endregion
-    }
+            #endregion
+
+            #region Q13: What does the 'default' keyword do in generics?
+            //default(T) or default returns the default value for type T: null for reference types, 0/false for value types.
+
+            #endregion
+        }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
         //{
