@@ -3,6 +3,7 @@ using G_NET_27_Advacned_01.Interface;
 using System;
 using System.ComponentModel;
 using System.Data;
+using System.Reflection.Metadata;
 using System.Runtime.Intrinsics.X86;
 
 
@@ -150,6 +151,13 @@ namespace G_NET_27_Advacned_01
             //Contravariance allows you to use a less derived type than originally specified. Marked with in keyword.T can only appear in input positions.
             #endregion
 
+            #region Q17: What is the difference between covariance and contravariance?
+//             Aspect        Covariance(out)        Contravariance(in)
+//             Direction     Derived → Base         Base → Derived
+//             T Position    Output only(return)	Input only(parameter)
+//             Example       IEnumerable<out T>     Action<in T>
+//             Think of as   Producer of T           Consumer of T
+            #endregion
         }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
