@@ -5,6 +5,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Reflection.Metadata;
 using System.Runtime.Intrinsics.X86;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 
 namespace G_NET_27_Advacned_01
@@ -152,11 +153,15 @@ namespace G_NET_27_Advacned_01
             #endregion
 
             #region Q17: What is the difference between covariance and contravariance?
-//             Aspect        Covariance(out)        Contravariance(in)
-//             Direction     Derived → Base         Base → Derived
-//             T Position    Output only(return)	Input only(parameter)
-//             Example       IEnumerable<out T>     Action<in T>
-//             Think of as   Producer of T           Consumer of T
+            //             Aspect        Covariance(out)        Contravariance(in)
+            //             Direction     Derived → Base         Base → Derived
+            //             T Position    Output only(return)	Input only(parameter)
+            //             Example       IEnumerable<out T>     Action<in T>
+            //             Think of as   Producer of T           Consumer of T
+            #endregion
+
+            #region Q18: How do static members work in generic types?
+            //Each closed generic type has its own copy of static fields.List<int> and List<string> have separate static data!
             #endregion
         }
         #region Swap Method
