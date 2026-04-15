@@ -11,5 +11,6 @@ namespace G_NET_27_Advacned_01.Interface
         T? GetValue(int id);
         void Add(T item);
         void Delete(T item);
+
     }
 }

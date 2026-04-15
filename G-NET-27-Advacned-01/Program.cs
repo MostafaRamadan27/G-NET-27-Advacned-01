@@ -170,9 +170,19 @@ namespace G_NET_27_Advacned_01
             //Pattern 2: Inherit with Concrete Type
             //public class UserRepository : Repository<User> { }
             //Pattern 3: Add New Type Parameter
-        //public class KeyedRepository<TKey, TEntity> : Repository<TEntity> { }
-        #endregion
-    }
+            //public class KeyedRepository<TKey, TEntity> : Repository<TEntity> { }
+            #endregion
+
+            #region Q20: Complete Exercise - Create a generic Cache<TKey, TValue>with Add, Get, Remove, Contains, and expiration support. 
+
+            //GenericCashe<string, string> result = new ();
+            //result.Add("Name", "Mostafa", 10);
+            //Console.WriteLine(result.ContainsKey("Name")); 
+
+            //Console.WriteLine(result.GetValue("Name")); 
+
+            #endregion
+        }
         #region Swap Method
         //public static void Swap<T>(ref T a , ref T b) 
         //{
